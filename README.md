@@ -1,16 +1,47 @@
-## Hi there 👋
+Hi, I'm Edebor Victor
 
-<!--
-**victor220k/victor220k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+|## About Me
+I am a cybersecurity student at NIIT Port Harcourt, pasionate about Offensive and defensive cybersecurity I enjoy building pratical cybersecurity project that demostrate real world skills in :
 
-Here are some ideas to get you started:
+- Penetration Testing
+-Log Analysis
+-Malware Analysis
+-Digital Foresics
+-OSINT
+-Threat Hunting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+## Project                   | Description                                                                 | Reporsitory
+OSINT Investigation            Conducted an OSINIT investigation on a traget system                          Comming soon 
+Log Analysis                   Analsised IIS and windows event log to identify atacks                        Comming soon
+
+## Skills
+## Operating System
+-Windows
+linux
+
+## Networking
+TCP/IP
+DNS
+HTTP
+FTP
+SSH
+TELNET
+
+## Cybersecurity Tools
+Nmap
+Wireshark
+Burp suit
+Metaspoit
+Git
+GitHub
+
+## Certification
+ISC2 certified in cybersecurity
+CompTIA Security+ (in progress)
+
+## Education
+NIIT Port Harcourt : Cybersecurity program
+
+## Contact
+Email: ejiowhorsamuel@gmail.com
